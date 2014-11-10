@@ -12,7 +12,7 @@ Game Features
 
 What's Missing
 ---------------
-* Car on Car Collision
+* Car on Car Collision (Cars are static rigid bodies unless it is your car)
 * More building diversity
 * Missions
 * Weapons
