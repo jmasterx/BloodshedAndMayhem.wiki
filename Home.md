@@ -1,4 +1,4 @@
-Game features
+Game Features
 --------------
 -Player can walk around
 -Collision with buildings
